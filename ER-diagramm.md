@@ -1,1 +1,1 @@
-![fd](TestGuru/public/TestGuru.png)
+![ER-diagramm](https://github.com/HabiFan/TestGuru/blob/task_4/public/TestGuru.png)
